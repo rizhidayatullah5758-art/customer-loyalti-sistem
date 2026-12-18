@@ -76,6 +76,7 @@ export type Database = {
           action_type: string
           action_value: string | null
           active: boolean
+          business_code: string
           created_at: string
           created_by: string | null
           ends_at: string | null
@@ -90,6 +91,7 @@ export type Database = {
           action_type?: string
           action_value?: string | null
           active?: boolean
+          business_code?: string
           created_at?: string
           created_by?: string | null
           ends_at?: string | null
@@ -104,6 +106,7 @@ export type Database = {
           action_type?: string
           action_value?: string | null
           active?: boolean
+          business_code?: string
           created_at?: string
           created_by?: string | null
           ends_at?: string | null
