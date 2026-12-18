@@ -24,6 +24,7 @@ export async function getHomeDashboard() {
     supabase
       .from('banners')
       .select('id,title,image_path,action_type,action_value,sort_order,starts_at,ends_at')
+      .eq('business_code', 'starpoint_garage')
       .eq('active', true)
       .order('sort_order')
       .order('created_at', { ascending: false }),
